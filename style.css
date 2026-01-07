@@ -1,0 +1,294 @@
+   * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #eef2f7;
+}
+
+.page {
+  
+
+  overflow: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: white;
+}
+
+.logo {
+  font-weight: bold;
+  color: #2563eb;
+  font-size: 18px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.btn-primary {
+  background: rgb(255, 255, 255);
+  color: #2563eb;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: #ffffff;
+  border: none;
+  color: #2563eb;
+  padding: 10px 18px;
+  border-radius: 16px;
+  cursor: pointer;
+  margin: 10px 10px 10px 10px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px;
+  background: linear-gradient(135deg, #ffffff, #b5c2d6, rgb(204, 216, 226));
+  
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  color: #555;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hero-image {
+  height: 100px;
+  width: px;
+  color: #2563eb;
+}
+
+/* FEATURES */
+.features {
+  text-align: center;
+  padding: 30px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.card i {
+  font-size: 30px;
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+/* TRUST */
+.trust {
+  display: flex;
+  padding: 30px 60px;
+  justify-content: space-between;
+}
+
+.trust-left {
+  width: 50%;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: minmax(500px, 1fr);
+}
+
+.trust-right span {
+  display: inline-block;
+  background: rgb(255, 255, 255);
+  padding: 8px 14px 20px 14px;
+  border-radius: 16px;
+  margin: 5px;
+}
+
+ .trust-right {
+        width: 100%;
+    }
+    .trust-right h4 {
+        margin-bottom: 15px;
+    }
+    
+
+    /* LOGOS GRID */
+    .logos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-top: 0;
+    }
+
+    .logo1 {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      height: 140px; 
+      font-size: 0.65em;
+      color: var(--light-text);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      border: 1px solid var(--border-color);
+    }
+    .logo1 i {
+        color: #4184db; 
+        margin-bottom: 5px;
+        font-size: 1.2em;
+        
+    }
+    .logo1 span {
+        margin-top: 5px;
+        font-size: 1.2em;
+    }
+    i{
+      font-size: 3em;
+    }
+
+/* PRICING */
+.pricing {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.price-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  width: 220px;
+  text-align: center;
+}
+
+.price-card.active {
+  border: 2px solid #2563eb;
+}
+
+.btn-card {
+  color: rgb(0, 100, 250);
+  border: 1px solid rgb(74, 114, 190);
+  padding: 10px 18px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.btn-card1{
+  color: white;
+  background-color: #2563eb;
+  border: 1px #2563eb;
+  border-radius: 16px;
+  padding: 10px 18px;
+}
+
+/* join */
+.join {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  margin: 20px 60px;
+  border-radius: 16px;
+}
+
+/* FOOTER */
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 60px;
+  background: white;
+}
+
+.footer-left i{
+  background: rgba(0, 0, 0, 0.2);
+  color: #4577e4;
+  font-size: 25px;
+}
+.footer-links a{
+  text-decoration: none;
+  color: #2563eb;
+}
+.social i{
+   color: #2563eb;
+}
+
+/* Responsive adjustments */
+    @media (max-width: 992px) {
+        .hero, .trust {
+            flex-direction: column;
+        }
+        .hero-text, .trust-left, .trust-right {
+            width: 100%;
+            padding-right: 0;
+            margin-bottom: 20px;
+        }
+         .features-grid, .pricing {
+            grid-template-columns: repeat(2, 1fr);
+            display: grid;
+        }
+         .pricing-card {
+            width: unset;
+         }
+        .pricing .quote-icon-left, .pricing .quote-icon-right {
+            display: none;
+        }
+    }
+    @media (max-width: 600px) {
+        .feature-grid, .logos, .pricing {
+            grid-template-columns: 1fr;
+        }
+        .navbar {
+            flex-direction: column;
+            gap: 10px;
+        }
+        nav a {
+            margin: 5px;
+        }
+        .join, .page {
+            padding: 20px;
+            margin: 20px;
+        }
+        footer {
+            flex-direction: column;
+            text-align: center;
+            gap: 15px;
+        }
+        .footer-links a, .social i {
+            margin: 0 10px;
+        }
+    }
